@@ -6,7 +6,7 @@
 
 <sub>Mansoura, Egypt · open to remote work</sub>
 
-<sub>[Portfolio](https://youssef-mohammed-dev-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-mohammed-84b295444/) · [Email](mailto:youssefmo.dev@gmail.com)</sub>
+<sub>[Portfolio](https://youssef-mohammed-dev-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-mohammed-dev/) · [Email](mailto:youssefmo.dev@gmail.com)</sub>
 
 </div>
 
