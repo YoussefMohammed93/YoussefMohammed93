@@ -75,8 +75,9 @@ Guided members through the front-end track and reviewed their progress, worked o
 
 **B.Sc. Computer Science** · Faculty of Computers and Information, Mansoura University · 2023 to expected 2027
 
-*Certification: Node.js, Express, MongoDB & More: The Complete Bootcamp · [Udemy](https://www.udemy.com/certificate/UC-05d81f9c-863d-4057-a549-eacbcefa539a/) · 42 hours, Oct 2026*
-*Certification: The Ultimate React Course 2025: React, Next.js, Redux & More · [Udemy] · 84 hours, Dec 2024*
+- **Certification:** Node.js, Express, MongoDB & More: The Complete Bootcamp · [Udemy](https://www.udemy.com/certificate/UC-05d81f9c-863d-4057-a549-eacbcefa539a/) · 42 hours, Oct 2026
+
+- **Certification:** The Ultimate React Course 2025: React, Next.js, Redux & More · [Udemy] · 84 hours, Dec 2024
 
 ## Languages
 
