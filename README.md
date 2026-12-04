@@ -28,7 +28,7 @@ Storefront with search, filters, sorting, variants, reviews, cart, wishlist and 
 [Live](https://lumina-demo-theta.vercel.app/) · [Code](https://github.com/YoussefMohammed93/Lumina-Fullstack-E-Commerce)
 
 ### LinkUp
-*Social platform*
+*Social media platform*
 
 Posts with real-time updates, infinite scroll and an emoji picker, Clerk authentication, image uploads, and forms validated with react-hook-form and Zod.
 
@@ -75,7 +75,8 @@ Guided members through the front-end track and reviewed their progress, worked o
 
 **B.Sc. Computer Science** · Faculty of Computers and Information, Mansoura University · 2023 to expected 2027
 
-*Certification: Node.js, Express, MongoDB & More, The Complete Bootcamp · [Udemy](https://www.udemy.com/certificate/UC-05d81f9c-863d-4057-a549-eacbcefa539a/) · 42 hours, Oct 2026*
+*Certification: Node.js, Express, MongoDB & More: The Complete Bootcamp · [Udemy](https://www.udemy.com/certificate/UC-05d81f9c-863d-4057-a549-eacbcefa539a/) · 42 hours, Oct 2026*
+*Certification: The Ultimate React Course 2025: React, Next.js, Redux & More · [Udemy] · 84 hours, Dec 2024*
 
 ## Languages
 
