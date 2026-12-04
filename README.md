@@ -1,157 +1,86 @@
 <div align="center">
 
-# 👋 Hi, I'm Youssef Mohammed
+# Youssef Mohammed
 
-### Full-Stack MERN Developer | React & Next.js Specialist
+**Full-stack MERN developer, React and Next.js on the front, Node and MongoDB behind.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://youssef-mohammed-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/youssef-mohammed-6893a031b)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youssefmohammed2093@gmail.com)
+<sub>Mansoura, Egypt · open to remote work</sub>
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Passionate **Full-Stack MERN Developer** with 3+ years of experience building modern, scalable web applications — from pixel-perfect frontends to robust backends. Currently pursuing a Bachelor's in Computer Science at Mansoura University (2023-2027).
-
-- 🚀 Delivered **45+ production-ready websites** for companies and clients worldwide
-- 🌍 Worked with **17+ clients** across the globe
-- 💼 Former **Frontend Head** at IEEE Mansoura Computer Society Chapter
-- 🎯 Specialized in React.js, Next.js, Node.js, Express.js, and MongoDB
-- 🌱 Strong advocate for web accessibility (WCAG), performance optimization, and clean architecture
-- 📍 Based in Mansoura, Egypt
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend Technologies
-```text
-HTML5 • CSS3 • JavaScript (ES6+) • TypeScript • React.js • Next.js
-Redux Toolkit • TanStack Query • React Hook Form • Zod • Zustand
-```
-
-### Styling & UI
-```text
-Tailwind CSS • Shadcn UI • Bootstrap • Material UI • Sass
-Framer Motion • Three.js • GSAP • Lenis • Responsive Design
-```
-
-### Backend & Database
-```text
-Node.js • Express.js • MongoDB • Mongoose • PostgreSQL • Prisma
-RESTful APIs • JWT Authentication • WebSockets • Convex
-```
-
-### Tools & Workflow
-```text
-Git • GitHub • VS Code • Cursor AI • npm • pnpm • Vite
-Postman • Figma • Notion • Docker • Vercel • Netlify
-ESLint • Prettier • Chrome DevTools • Lighthouse
-```
-
-### Core Competencies
-```text
-Full-Stack Architecture • RESTful API Design • Database Schema Design
-Web Accessibility (WCAG) • Performance Optimization • Cross-browser Compatibility
-Mobile-First Design • SEO Best Practices • Component-driven Architecture
-```
-
----
-
-## 💼 Professional Experience
-
-**MERN Stack Developer** | Freelance (2025 - Present)
-- Architected and delivered 12+ full-stack MERN applications from scratch to deployment
-- Designed secure RESTful APIs with Node.js and Express, implementing JWT authentication
-- Optimized database schemas using MongoDB and Mongoose for rapid data retrieval
-- Integrated third-party services, WebSockets for real-time features, and comprehensive error handling
-
-**Frontend Developer** | Freelance (2024 - Present)
-- Delivered 30+ real-world projects for clients worldwide
-- Built full-stack e-commerce platforms with payment integration (Stripe)
-- Developed responsive dashboards, admin panels, and mobile applications using React Native
-- Implemented modern UI/UX with animations and micro-interactions
-
-**Frontend Head** | IEEE Mansoura Computer Society Chapter (Mar 2024 - Dec 2024)
-- Led and mentored 20+ students in modern frontend technologies
-- Designed and developed the official chapter website: [ieeemansb.org](https://ieeemansb.org)
-- Implemented modern UI/UX with performance optimization and accessibility standards
-
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack | Links |
-|---------|-------------|------------|-------|
-| **V-Quiz** | AI-powered learning platform that transforms any topic into quizzes and flashcards using Google Gemini | Next.js, TypeScript, Convex, Clerk, Gemini AI, Tailwind CSS | [Live](https://v-quiz-demo.vercel.app) · [GitHub](https://github.com/YoussefMohammed93/V-QUIZ) |
-| **Tasawoq** | Full-featured e-commerce app with Stripe checkout, PDF invoices, delivery maps, and drag-and-drop admin dashboard | Next.js 15, React 19, TypeScript, Tailwind v4, Convex, Clerk, Stripe | [Live](https://tasawoq.netlify.app) |
-| **Linkup** | Social media platform with authentication, post creation, and real-time updates | React, Next.js, TypeScript, Tailwind CSS | [Live](https://linkup-pi.vercel.app) · [GitHub](https://github.com/YoussefMohammed93/Linkup) |
-| **Taskmate** | Comprehensive task management app with CRUD operations and real-time updates | React, Next.js, TypeScript | [Live](https://taskmate-delta.vercel.app) · [GitHub](https://github.com/YoussefMohammed93/Taskmate) |
-| **Frontend Hub** | Developer learning platform with organized technical content | React, Next.js, TypeScript, Convex | [Live](https://frontend-hub-xi.vercel.app) · [GitHub](https://github.com/YoussefMohammed93/Frontend-Hub) |
-| **Notion Clone** | Full-featured note-taking app with real-time updates and user authentication | Next.js, TypeScript, Convex, Tailwind CSS | [Live](https://notion-clone-matrix.vercel.app) · [GitHub](https://github.com/YoussefMohammed93/Notion-Clone) |
+<sub>[Portfolio](https://youssef-mohammed-dev-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-mohammed-84b295444/) · [Email](mailto:youssefmo.dev@gmail.com)</sub>
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## About
 
-<div align="center">
+Final-year Computer Science student at Mansoura University, freelancing since 2023: about three years of taking a product from an idea or a design to a site that is live, with 15 client projects delivered so far. Most of that work is React and Next.js on the front, Node.js and Express behind, MongoDB for data. Looking for a junior full-stack role, remote.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YoussefMohammed93&show_icons=true&theme=tokyonight&hide_border=true)
+## Projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMohammed93&layout=compact&theme=tokyonight&hide_border=true)
+### Lumina
+*E-commerce store for furniture and home interiors*
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YoussefMohammed93&theme=tokyonight&hide_border=true)
+Storefront with search, filters, sorting, variants, reviews, cart, wishlist and order tracking. Stripe checkout with webhooks plus cash on delivery, Google sign-in, Cloudinary image hosting. An admin dashboard for products, categories, orders, customers, review moderation and store settings, on a REST API with request validation and centralized error handling.
 
-</div>
+`React 19` `TypeScript` `Vite` `Tailwind CSS` `shadcn/ui` `Node.js` `Express` `MongoDB` `Stripe` `Cloudinary`
+
+[Live](https://lumina-demo-theta.vercel.app/) · [Code](https://github.com/YoussefMohammed93/Lumina-Fullstack-E-Commerce)
+
+### LinkUp
+*Social platform*
+
+Posts with real-time updates, infinite scroll and an emoji picker, Clerk authentication, image uploads, and forms validated with react-hook-form and Zod.
+
+`Next.js 15` `React 19` `TypeScript` `Convex` `Clerk` `Tailwind CSS` `shadcn/ui`
+
+[Live](https://linkup-demo.vercel.app/) · [Code](https://github.com/YoussefMohammed93/LinkUp-SocialMedia-Platform)
+
+### TaskMate
+*Tasks, notes and goals*
+
+Tasks with priorities, categories, recurring schedules and subtasks, notes with tags and folders, goals with milestones, plus a Pomodoro timer, calendar views and a dashboard.
+
+`Next.js` `React 19` `TypeScript` `Clerk` `BlockNote` `dnd-kit` `Tailwind CSS`
+
+[Live](https://task-mate-demo.vercel.app/) · [Code](https://github.com/YoussefMohammed93/TaskMate-Productivity-WebApp)
+
+### V-QUIZ
+*AI quiz and study app*
+
+Builds multiple-choice, flashcard and true/false quizzes from a chat, explains each answer and tracks progress.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Convex` `Clerk` `Google Gemini API`
+
+[Live](https://v-quiz-demo.vercel.app/) · [Code](https://github.com/YoussefMohammed93/V-QUIZ-AI-Platform)
+
+## Stack
+
+| Layer | Tools |
+| --- | --- |
+| Front end | JavaScript, TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, React Query, Framer Motion |
+| Back end | Node.js, Express, MongoDB, Mongoose, PostgreSQL, Convex, REST APIs, JWT authentication |
+| Services | Clerk, Stripe, Cloudinary, Google OAuth, Zod, react-hook-form |
+| Tools | Git, GitHub, Docker, Postman, Vite, Vercel, Figma, pnpm |
+
+## Experience
+
+**Freelance Web Developer** · self-employed · 2023 to present<br>
+Built 15 projects for clients found through Facebook, LinkedIn and referrals: React on the front end, Node.js, Express and MongoDB behind, working with each client from requirements to deployment.
+
+**Front-End Supervisor, Front-End Committee** · [IEEE Mansoura Computer Society Chapter](https://mansoura.ieee.org/profile/cmv2h33d5003q0crndypp3wyv) · Nov 2024 to Oct 2025<br>
+Guided members through the front-end track and reviewed their progress, worked on committee projects and with the team on GitHub.
+
+## Education
+
+**B.Sc. Computer Science** · Faculty of Computers and Information, Mansoura University · 2023 to expected 2027
+
+*Certification: Node.js, Express, MongoDB & More, The Complete Bootcamp · [Udemy](https://www.udemy.com/certificate/UC-05d81f9c-863d-4057-a549-eacbcefa539a/) · 42 hours, Oct 2026*
+
+## Languages
+
+Arabic (native) · English (B1)
 
 ---
 
-## 🎓 Education & Achievements
-
-🎓 **Bachelor of Computer Science** | Mansoura University (2023-2027)
-
-🏅 **Achievements:**
-- 🥉 5th Place - DevFest Mansoura Hackathon 2024 (GDG Delta)
-- 💻 Frontend Developer - Open Source IEEE Web Project (Aug 2024)
-- 🎤 PR/FR Member - CIS Student Activity (May 2024 - Mar 2025)
-
----
-
-## 🌐 Languages
-
-- 🇪🇬 **Arabic** - Native
-- 🇬🇧 **English** - Professional Working Proficiency (B2)
-- 🇩🇪 **German** - Basic (A1)
-
----
-
-## 📫 Get in Touch
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Website-4CAF50?style=for-the-badge)](https://youssef-mohammed-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/youssef-mohammed-6893a031b)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/YoussefMohammed93)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/+201062658632)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:youssefmohammed2093@gmail.com)
-
-📍 Mansoura, Egypt | 📞 +20 106 265 8632
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Passionate about building accessible, high-performance web applications that make a difference"
-
-![Profile Views](https://komarev.com/ghpvc/?username=YoussefMohammed93&color=blueviolet&style=flat-square)
-
-</div>
+<sub>Mansoura, Egypt · [youssefmo.dev@gmail.com](mailto:youssefmo.dev@gmail.com) · [Portfolio](https://youssef-mohammed-dev-io.vercel.app/)</sub>
