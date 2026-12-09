@@ -27,14 +27,14 @@ Storefront with search, filters, sorting, variants, reviews, cart, wishlist and 
 
 [Live](https://lumina-demo-theta.vercel.app/) · [Code](https://github.com/YoussefMohammed93/Lumina-Fullstack-E-Commerce)
 
-### LinkUp
-*Social media platform*
+### Relay CRM
+*Sales CRM for small teams*
 
-Posts with real-time updates, infinite scroll and an emoji picker, Clerk authentication, image uploads, and forms validated with react-hook-form and Zod.
+A pipeline board with drag and drop between stages, contacts and companies with search, filters and pagination, tasks with priorities and due dates, and an inbox that tracks which replies are handled. A dashboard for open pipeline value, weighted forecast, win rate and a six-month won/lost trend, with role-based access for admins and reps, a read-only demo account, and light and dark themes.
 
-`Next.js 15` `React 19` `TypeScript` `Convex` `Clerk` `Tailwind CSS` `shadcn/ui`
+`Next.js 16` `React 19` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Tailwind CSS` `shadcn/ui`
 
-[Live](https://linkup-demo.vercel.app/) · [Code](https://github.com/YoussefMohammed93/LinkUp-SocialMedia-Platform)
+[Live](https://relay-crm-eta.vercel.app/) · [Code](https://github.com/YoussefMohammed93/Relay-CRM)
 
 ### TaskMate
 *Tasks, notes and goals*
